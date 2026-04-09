@@ -1,8 +1,9 @@
+import os
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
 from deep_translator import GoogleTranslator
 
-TOKEN = "8612171957:AAHxNHR4ZZX4m-FckRmIiwIQeViz0rf-cMQ"
+TOKEN = os.environ.get("8612171957:AAF5eVgJ0QZPj0xZ_Ll232ApmvJye0e4QJM")
 
 # Start message
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
